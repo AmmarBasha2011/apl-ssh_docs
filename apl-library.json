@@ -1,0 +1,20 @@
+{
+  "name": "ssh_docs",
+  "package": "ssh-docs",
+  "version": "1.0.0",
+  "title": "مكتبة ssh_docs للغة APL",
+  "description": "مكتبة ssh_docs للغة APL. كلمات عربية للغة APL تلف حزمة ssh_docs.",
+  "entry": "ssh_docs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ssh-docs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ssh_docs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ssh_docs"
+}
